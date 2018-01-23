@@ -1,7 +1,16 @@
-O ProjectX implementa dois tipos de árvores no banco de dados: Tabela de adjacência e Aninhamento de nós. Aqui mostrarei a interface disponível para cada um dos tipos:
+O ProjectX implementa dois tipos de árvores no banco de dados: Tabela de adjacência e Aninhamento de nós. Embora, os dois utilizam algoritmos diferentes, ambos utilizam a mesma interface de interação cuja informação serão detalhadas nesta seção.
 
-* /node
-Usa a árvore por aninhamento de nós. Possui as seguintes funções
+***
+
+## Acesso
+  * Para acessar a web api, a partir do endereço base (url para execução do WAR), utilize o seguinte:
+    * /node: para utilizar a árvore implementada por Aninhamento de Nós;
+    * /node0: para utilizar a árvore implementada por Tabela de Adjacência;
+  * Para fins de exemplo, será utilizado a notação "/node" tanto para se referir ao um ou outro.
+  * Importante lembrar que cada implementação possui sua própria tabela no banco de dados.
+
+***
+## Operações
   * GET:
     * Obtém todos os nós das árvores;
     * URL: ../node;
@@ -37,7 +46,41 @@ Usa a árvore por aninhamento de nós. Possui as seguintes funções
         * **boolean** hasChildren
 
   * POST:
+    * Insere um nó na árvore;
+    * **URL**: ../node;
+    * Modelo de Requisição(Request):
+        * **String** code
+        * **String** description
+        * **int** parentID
+        * **String** detail
+    * Modelo de Resposta (Response):
+      * **boolean** hasError
+      * **String** error
+      * **boolean** hasWarning
+      * **String** warning
+      * **int** id
   * PUT:
+    * Edita um nó na árvore;
+    * **URL**: ../node;
+    * Modelo de Requisição(Request):
+        * **String** code
+        * **String** description
+        * **int** parentID
+        * **String** detail
+        * **int** id
+    * Modelo de Resposta (Response):
+      * **boolean** hasError
+      * **String** error
+      * **boolean** hasWarning
+      * **String** warning
+      * **int** id
   * DELETE:
-
-* /node0
+    * Deleta um nó específico e seus nós filhos;
+    * **URL**: ../node/{param};
+      * **{param}**: id do nó base que deseja deletar;
+    * Modelo de Resposta (Response):
+      * **boolean** hasError
+      * **String** error
+      * **boolean** hasWarning
+      * **String** warning
+      * **String** result
