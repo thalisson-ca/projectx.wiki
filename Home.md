@@ -7,5 +7,5 @@ Este projeto implementa uma web service JAVA como interface, e utiliza Hibernate
 * Criado no Eclipse;
 * Tipo de Projeto: MAVEN;
 * Banco de Dados: Hibernate + MySQL;
-* Apache Tom Cat;
+* Servidor Web: Apache Tom Cat;
 
