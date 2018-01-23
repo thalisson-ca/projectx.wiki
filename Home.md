@@ -1,1 +1,9 @@
-Documentação do Projeto X
+Objetivo deste aplicativo é implementar as operações básicas de uma árvore, cujo os nós serão armazenados em um banco de dados.
+
+Este projeto implementa uma web service JAVA como interface, e utiliza Hibernate para a comunicação com o MySQL.
+
+_Dados Técnicos:_
+
+* Projeto MAVEN, importado no Eclipse;
+* Hibernate + MySQL;
+
