@@ -2,7 +2,7 @@ Objetivo deste aplicativo é implementar as operações básicas de uma árvore,
 
 Este projeto implementa uma web service JAVA como interface, e utiliza Hibernate para a comunicação com o MySQL.
 
-_Dados Técnicos:_
+**Dados Técnicos:**
 
 * Projeto MAVEN, importado no Eclipse;
 * Hibernate + MySQL;
